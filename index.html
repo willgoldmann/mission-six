@@ -1047,12 +1047,17 @@ var MD = [{"id": "m1", "t": "Prologue", "ch": "PROLOGUE", "badge": "", "bl": ["L
     if(m.vid){ return '<iframe src="https://www.youtube-nocookie.com/embed/'+m.vid+'" title="video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>'; }
     return '<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLCoSUefLJQE4" title="video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
   }
+  var homeY=0;
   function route(){
     var h=location.hash||'';
     var m=null;
     if(h.indexOf('#pg-')===0){ var id=h.slice(4);
       for(var i=0;i<MD.length;i++){ if(MD[i].id===id){ m=MD[i]; break; } } }
-    if(!m){ pg.classList.remove('on'); pgv.innerHTML=''; return; }
+    if(!m){
+      pg.classList.remove('on'); pgv.innerHTML='';
+      if(homeY){ var y=homeY; homeY=0; requestAnimationFrame(function(){ window.scrollTo(0,y); }); }
+      return; }
+    if(!pg.classList.contains('on')) homeY=window.scrollY||0;
     pg.classList.add('on'); pg.scrollTop=0;
     pgch.textContent=m.ch; pgt.textContent=m.t;
     pgv.innerHTML=embed(m);
@@ -1074,6 +1079,7 @@ var MD = [{"id": "m1", "t": "Prologue", "ch": "PROLOGUE", "badge": "", "bl": ["L
     lk+='<a class="vlink dim" href="'+m.walk+'">written walkthrough &#8599;</a>';
     pglk.innerHTML=lk;
   }
+  document.querySelectorAll('a.back').forEach(function(a){ a.addEventListener('click',function(e){ e.preventDefault(); location.hash='#home'; }); });
   window.addEventListener('hashchange',route);
   route();
 })();
