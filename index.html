@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission Six · The GTA 6 Mission Guide</title>
+<noscript><style>.reveal{opacity:1;transform:none}.pg{display:none!important}</style></noscript>
+<style>
+:root{--bg:#12081f;--card:#1c1038;--card2:#271648;--pink:#ff3d7f;--sun:#ff8a3d;--teal:#2ee6c8;--txt:#f6f0ff;--mut:#a89ed1;--line:rgba(255,255,255,.10)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.5;padding-bottom:70px}
+.bar{position:sticky;top:0;z-index:50;background:rgba(18,8,31,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:13px 18px;display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--pink),var(--sun));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;color:#1a0a2e;flex:none;transition:transform .3s cubic-bezier(.22,.75,.2,1)}
+.logo:hover{transform:rotate(-8deg) scale(1.08)}
+.bar h1{font-size:15px;letter-spacing:2.5px;font-weight:800}
+.bar h1 em{font-style:normal;color:var(--pink)}
+.stamp{margin-left:auto;font-size:9px;color:var(--mut);text-align:right;letter-spacing:1px;line-height:1.35}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.hero{padding:34px 0 6px}
+.eyebrow{color:var(--teal);font-size:11px;letter-spacing:2.5px;font-weight:700;margin-bottom:10px}
+.hero h2{font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.5px;margin-bottom:12px;background:linear-gradient(120deg,#fff 55%,var(--sun));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h2 span{-webkit-text-fill-color:var(--pink)}
+.hero p{color:var(--mut);font-size:14.5px;margin-bottom:18px}
+.sbox{display:flex;gap:8px;margin-bottom:14px}
+.sbox input{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--txt);font-size:15px;outline:none;transition:border-color .25s ease, box-shadow .25s ease}
+.sbox input:focus{border-color:var(--pink);box-shadow:0 0 0 3px rgba(255,61,127,.18)}
+.sbox button{background:var(--pink);border:0;border-radius:12px;color:#1a0a2e;font-weight:800;font-size:13px;padding:0 18px;letter-spacing:1px;cursor:pointer;transition:transform .18s ease}
+.sbox button:active{transform:scale(.94)}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 6px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 8px 10px;text-align:center}
+.chip b{display:block;font-size:20px;font-weight:800;background:linear-gradient(135deg,var(--pink),var(--sun));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.chip b.teal{color:var(--teal)}
+.chip span{font-size:8.5px;letter-spacing:1.2px;color:var(--mut);font-weight:600}
+.how{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:20px 0}
+.how h3{font-size:11px;letter-spacing:2px;color:var(--teal);margin-bottom:9px}
+.how li{margin-left:16px;font-size:13.5px;color:var(--mut);margin-bottom:6px}
+.how li b{color:var(--txt)}
+.man{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:18px;margin:20px 0}
+.man h3{font-size:11px;letter-spacing:2px;color:var(--pink);margin-bottom:4px}
+.man>p.sub{font-size:13px;color:var(--mut);margin-bottom:10px}
+.man details{border-top:1px solid var(--line);padding:11px 0}
+.man summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.man summary::-webkit-details-marker{display:none}
+.man summary .chev{color:var(--pink);font-weight:400}
+.man details[open] summary .chev{transform:rotate(45deg);display:inline-block}
+.man .mbody{font-size:13.5px;color:var(--mut);margin-top:8px}
+.chap{margin:26px 0 4px}
+h2.ch{font-size:13px;letter-spacing:2.5px;color:var(--pink);font-weight:800;padding:6px 0 10px;border-bottom:2px solid rgba(255,138,61,.35);margin-bottom:4px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;overflow:hidden;transition:border-color .25s ease}
+.m summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:13px 14px;font-weight:700;font-size:14.5px}
+.m summary::-webkit-details-marker{display:none}
+.m .num{width:26px;height:26px;flex:none;border-radius:8px;background:rgba(255,61,127,.15);color:var(--pink);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}
+.m .num:empty{display:none}
+.m .nm{flex:1;min-width:0}
+.m .chev{color:var(--pink);font-size:18px;font-weight:400;transition:transform .25s ease}
+.m[open] .chev{transform:rotate(45deg)}
+.m[open]{border-color:rgba(255,61,127,.38)}
+.tag{font-size:8px;letter-spacing:1px;padding:3px 7px;border-radius:20px;font-weight:800;flex:none}
+.tag.miss{background:rgba(255,61,127,.17);color:#ff85b4;position:relative;padding-left:16px}
+.tag.miss::before{content:"";position:absolute;left:7px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#ff3d7f;animation:pulse 1.8s ease-in-out infinite}
+.tag.opt{background:rgba(45,212,191,.14);color:var(--teal)}
+.tag.ponr{background:rgba(255,255,255,.1);color:#fff}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.body{padding:0 14px 13px;border-top:1px solid var(--line)}
+.instr{margin:10px 0 0 16px;font-size:13.5px;color:var(--mut)}
+.instr li{margin-bottom:5px}
+.lbl{font-size:9.5px;letter-spacing:2px;color:var(--teal);font-weight:800;margin:12px 0 4px}
+.written{font-size:12px;color:var(--mut)}
+.tip{margin-top:11px;background:rgba(46,230,200,.08);border:1px solid rgba(46,230,200,.28);border-radius:10px;padding:10px 12px;font-size:13px;color:#cfeee9}
+.ttag{color:var(--teal);font-weight:800;font-size:9.5px;letter-spacing:1.5px;margin-right:6px}
+.moreinfo{display:block;text-align:center;margin-top:12px;background:linear-gradient(135deg,var(--pink),var(--sun));color:#1a0a2e;font-weight:800;font-size:12.5px;letter-spacing:1.5px;text-decoration:none;padding:11px;border-radius:11px;transition:transform .18s ease, box-shadow .25s ease}
+.moreinfo:hover{box-shadow:0 8px 24px rgba(255,61,127,.4)}
+.moreinfo:active{transform:scale(.97)}
+.src{display:inline-block;margin-top:9px;color:var(--mut);text-decoration:none;font-size:11.5px}
+.bug{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin:8px 0}
+.bug b{display:block;font-size:13.5px;color:var(--sun)}
+.bug p{font-size:13.5px;color:var(--mut);margin-top:4px}
+.bug p a{color:var(--teal);text-decoration:none;font-weight:700}
+/* mission page (hash-routed overlay) */
+.pg{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
+.pg.on{display:block}
+.pgwrap{max-width:640px;margin:0 auto;padding:0 18px 60px}
+.pgtop{display:flex;align-items:center;gap:10px;padding:14px 0}
+.back{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--txt);font-size:13px;font-weight:700;padding:9px 14px;border-radius:22px;text-decoration:none;display:inline-block;transition:transform .18s ease}
+.back:active{transform:scale(.95)}
+.pgch{color:var(--teal);font-size:10px;letter-spacing:2px;font-weight:800;margin-left:auto}
+.pg h2{font-size:26px;font-weight:800;letter-spacing:-.4px;margin:2px 0 14px}
+.vbig{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.vbig iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vfall{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:var(--mut);font-size:12px;text-decoration:none}
+.vfall b{color:var(--pink);font-size:14px}
+.pg .lbl{margin-top:18px}
+.pg .steps{margin:0 0 0 18px;font-size:14px}
+.pg .steps li{margin-bottom:9px}
+.pg .steps b{color:var(--pink)}
+.pg .instr{font-size:14px}
+.pg .tip{margin-top:14px}
+.pg .vrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.vlink{background:rgba(255,61,127,.13);color:#ff92bb;text-decoration:none;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:20px}
+.vlink.dim{background:rgba(255,255,255,.06);color:var(--mut)}
+.noresult{display:none;text-align:center;color:var(--mut);padding:26px 0;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:18px 0 26px;font-size:11px;color:var(--mut)}
+footer a{color:var(--teal);text-decoration:none}
+.reveal{opacity:0;transform:translateY(16px)}
+.reveal.in{opacity:1;transform:translateY(0);transition:opacity .5s ease,transform .5s cubic-bezier(.22,.75,.2,1)}
+.chip{transition:transform .18s ease;will-change:transform}
+.m:hover{border-color:rgba(255,61,127,.3)}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none}.chip,.moreinfo,.back,.logo{transition:none}.tag.miss::before{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="logo">6</div><h1>MISSION <em>SIX</em> · GTA 6</h1><div class="stamp">UPDATED<br>DEC 29, 2026</div></div>
+<div class="wrap" id="home">
+  <div class="hero reveal">
+    <div class="eyebrow">VICE CITY · LEONIDA · 2027 CYCLE</div>
+    <h2>Put in the mission<br>you're <span>working on.</span></h2>
+    <p>Every story mission, bullet-point instructions, a video you can watch right here, and pro tips on top.</p>
+  </div>
+  <div class="sbox reveal" style="transition-delay:.06s"><input id="q" type="search" placeholder="type a mission… e.g. cartel heist" autocomplete="off"><button id="go">FIND</button></div>
+  <div class="chips reveal" style="transition-delay:.1s">
+    <div class="chip"><b data-count="109">109</b><span>MAIN MISSIONS</span></div>
+    <div class="chip"><b class="teal" data-count="8">8</b><span>ENDINGS</span></div>
+    <div class="chip"><b class="teal" data-count="5">5</b><span>CHAPTERS</span></div>
+  </div>
+  <div class="how reveal">
+    <h3>HOW THIS WORKS</h3>
+    <ul>
+      <li><b>Type the mission you're on</b> and hit find. It filters every mission below.</li>
+      <li><b>Tap a mission</b> for bullet-point instructions and a pro tip.</li>
+      <li><b>Tap MORE INFO</b> to open its own page: the video, big, ready to watch, with the full walkthrough under it.</li>
+      <li><b>Missable ones blink pink.</b> Do those before you move the story on. They don't come back.</li>
+    </ul>
+  </div>
+  <div class="man reveal">
+    <h3>FIELD MANUAL</h3>
+    <p class="sub">The rules of Leonida, so you don't learn them the hard way.</p>
+    <details><summary>The reputation system <span class="chev">+</span></summary><div class="mbody">Shoot enemies in the legs and let them live: hardened rep. Full stealth: professional rep. Killing everyone: psychopath, and cops start firing on sight. Killing cops or civilians: irredeemable. Want the good reputation lane? Wound, don't kill, and sneak when you can.</div></details>
+    <details><summary>Money: BuckMe, savings and the caps <span class="chev">+</span></summary><div class="mbody">Pocket cash caps out and overflow goes to BuckMe checking, which feeds Family Savings. Some story missions only unlock when you've saved enough, like the $15,000 gate at the end of Chapter 2 (Prepare for Vice City). Deposit at any ATM and keep savings fat, it feeds your ending too.</div></details>
+    <details><summary>Saves, because there's no mission replay <span class="chev">+</span></summary><div class="mbody">GTA 6 has no gold medals and no mission replay. Keep one manual save at the start and one at the end of each chapter. Before the finale (Unfinished Business onward) make two: the 8 endings are decided by your choices in Protective Custody and The End of the Road, plus your relationship meter, savings and criminal profile. After the credits you rewind to just before the finale, so extra saves mean extra endings.</div></details>
+    <details><summary>Healing and gear <span class="chev">+</span></summary><div class="mbody">Zombix is the healing item, carry 5, buy at convenience stores, use from the item wheel. The snap gun Yasmani gives you in Chapter 3 (after the jewelry jobs) is silent lockpicking for the rest of the game. Golden KZ-59 in Fresh Evidence, golden Draco in Bricked Up: both keepable if you know the trick.</div></details>
+    <details><summary>100% and side people <span class="chev">+</span></summary><div class="mbody">Study 100 of the 255 animals with the binoculars as you go. Strangers &amp; Freaks questlines mostly stay available after the story; the missable ones don't count for trophies anyway. If a quest won't appear, sleep or do other quests, then check the map's pink story book icon for pending missions.</div></details>
+    <details><summary>Playing as Jason or Lucia <span class="chev">+</span></summary><div class="mbody">From Coffee Break (Chapter 2) on, hold right on the D-pad to switch characters and give your partner orders. Some missions are marked one-protagonist-only. If a mission won't start, you may be on the wrong character.</div></details>
+    <details><summary>Stuck or failed? <span class="chev">+</span></summary><div class="mbody">The fail screen offers Retry, Skip and Restart. Skip exists: GTA 6 lets you skip past brutal checkpoints. Try once or twice, then take the skip and keep the night moving.</div></details>
+  </div>
+  <section class="chap"><h2 class="ch reveal">PROLOGUE</h2><div class="list"><details class="m" id="m1"><summary><span class="num">1</span><span class="nm">Prologue</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia meets with a prison counselor to talk about her arrest and her chances of early release.</li>
+</ul>
+<p class="lbl">FULL WALKTHROUGH</p>
+<p class="written">written out on its own page — tap More Info below.</p>
+<p class="tip"><span class="ttag">PRO TIP</span> It's built so you CAN'T lose the cops — the escape loops back into the story. Just enjoy the flashback.</p>
+<a class="moreinfo" href="#pg-m1">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-prologue-walkthrough">written guide &#8599;</a></div></details></div></section>
+<section class="chap"><h2 class="ch reveal">CHAPTER 1 · JUST LIKE PARADISE</h2><div class="list"><details class="m" id="m2"><summary><span class="num">2</span><span class="nm">Gone Fishing</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>A smuggling run with Cal and Donnie goes wrong, and Jason has to head into Kingfishers territory in Pelican Valley.</li>
+</ul>
+<p class="lbl">FULL WALKTHROUGH</p>
+<p class="written">written out on its own page — tap More Info below.</p>
+<p class="tip"><span class="ttag">PRO TIP</span> Sneak the camp instead of shooting for a Professional rep bump — crouch-walk fast with the stick, grab enemies from behind. Grab the cash in the white and red trailer on the way to the plane, it's missable inside the mission.</p>
+<a class="moreinfo" href="#pg-m2">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-gone-fishing-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="oget shirley's rum"><summary><span class="num"></span><span class="nm">Get Shirley's Rum</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason's neighbor Shirley is thirsty for rum and asks him to pick some up from the store.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Gone for good once you leave Chapter 1. Two minutes of work, grab it.</p>
+<a class="moreinfo" href="#pg-oget shirley's rum">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="osteal the scooter"><summary><span class="num"></span><span class="nm">Steal the Scooter</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Shirley has an unusual plan involving her neighbor's mobility scooter.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Chapter 1 exclusive too. Do both Shirley jobs back to back.</p>
+<a class="moreinfo" href="#pg-osteal the scooter">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m3"><summary><span class="num">3</span><span class="nm">Gear Up</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason visits the local Ammu-Nation to pick up a new longarm.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Stock up on Zombix here and at every convenience store after — carry 5.</p>
+<a class="moreinfo" href="#pg-m3">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m4"><summary><span class="num">4</span><span class="nm">Unwanted Attention</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Cal and Jason head to Hamlet to recover a payment owed to Brian from the police impound.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The impound lot wants stealth more than bullets. Cops see everything.</p>
+<a class="moreinfo" href="#pg-m4">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m5"><summary><span class="num">5</span><span class="nm">Lab Fees</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason collects Brian's rent from a gift shop that hides more than souvenirs.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> What's behind the gift shop counter pays better than the rent. Look around before you leave.</p>
+<a class="moreinfo" href="#pg-m5">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m6"><summary><span class="num">6</span><span class="nm">Pipework</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>While collecting rent from Mandy, one of Brian's tenants, Jason ends up doing some home repairs.</li>
+</ul>
+<a class="moreinfo" href="#pg-m6">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m7"><summary><span class="num">7</span><span class="nm">Just a Scratch</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason takes his battered Ganado to Joey at Coastal Auto Care for some much-needed repairs.</li>
+</ul>
+<a class="moreinfo" href="#pg-m7">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m8"><summary><span class="num">8</span><span class="nm">Hey Arnold!</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Brian's long-time broker Arnold has stopped answering, and Jason and Cal help track him down.</li>
+</ul>
+<a class="moreinfo" href="#pg-m8">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m9"><summary><span class="num">9</span><span class="nm">Island Dreams</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Kenton needs Jason to lead a bachelor party on a dive to a shipwreck, with some treasure hunting on the side.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The treasure near the wreck is easy to miss — sweep the reef in a slow circle before surfacing. And study fish with the binoculars while you're down there, it counts toward 100%.</p>
+<a class="moreinfo" href="#pg-m9">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m10"><summary><span class="num">10</span><span class="nm">Feng Shui</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Cal hang out at home and rearrange the furniture before Lucia arrives.</li>
+</ul>
+<a class="moreinfo" href="#pg-m10">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="opick up groceries"><summary><span class="num"></span><span class="nm">Pick Up Groceries</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Buy some groceries and bring them home before Lucia arrives.</li>
+</ul>
+<a class="moreinfo" href="#pg-opick up groceries">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="obuy flowers"><summary><span class="num"></span><span class="nm">Buy Flowers</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Order some flowers for Lucia and have them delivered to the house.</li>
+</ul>
+<a class="moreinfo" href="#pg-obuy flowers">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-buy-flowers-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="obuy lucia a necklace"><summary><span class="num"></span><span class="nm">Buy Lucia a Necklace</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Buy Lucia a necklace from The Siren's Chest jewelry store as a gift.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Gifts here feed the relationship meter that decides your endings later. Do them.</p>
+<a class="moreinfo" href="#pg-obuy lucia a necklace">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="oget the chop"><summary><span class="num"></span><span class="nm">Get The Chop</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Visit Barnacle Beauties to get a new haircut or tidy up your beard.</li>
+</ul>
+<a class="moreinfo" href="#pg-oget the chop">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-get-the-chop-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="oget lucia's clothes"><summary><span class="num"></span><span class="nm">Get Lucia's Clothes</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia asks Jason to collect some clothes from her friend Andy at the Manatee's Rest bar.</li>
+</ul>
+<a class="moreinfo" href="#pg-oget lucia's clothes">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="ocatch a bigger fish"><summary><span class="num"></span><span class="nm">Catch a Bigger Fish</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Cal bets Jason he can't land a stoplight parrotfish heavier than 2 lbs.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Fish at dawn or dusk, bigger bites come in low light.</p>
+<a class="moreinfo" href="#pg-ocatch a bigger fish">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m11"><summary><span class="num">11</span><span class="nm">Coming Home</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia is getting out of Hamlet Correctional and needs a ride home.</li>
+</ul>
+<a class="moreinfo" href="#pg-m11">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m12"><summary><span class="num">12</span><span class="nm">Clean Up After Donnie</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>A lost package from Donnie's botched delivery is sending a signal near a fishing spot in Hamlet.</li>
+</ul>
+<a class="moreinfo" href="#pg-m12">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m13"><summary><span class="num">13</span><span class="nm">Buck Me</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia needs a bank account for her community service pay, so Jason meets her at the Fleeca bank.</li>
+</ul>
+<a class="moreinfo" href="#pg-m13">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m14"><summary><span class="num">14</span><span class="nm">Down to Earth</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Brian wants Jason at the marina for a new job, and Lucia decides to come along.</li>
+</ul>
+<a class="moreinfo" href="#pg-m14">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-down-to-earth-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="omeditate with lucia"><summary><span class="num"></span><span class="nm">Meditate with Lucia</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia invites Jason to take a moment and meditate with her at his house.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Relationship points you can't get back. Take the five quiet minutes.</p>
+<a class="moreinfo" href="#pg-omeditate with lucia">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="ofind the lost drugs"><summary><span class="num"></span><span class="nm">Find the Lost Drugs</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Follow the signals and search four areas of the swamp for lost drug packages.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Four signals, four packages — do them in one sweep so you don't re-drive the swamp.</p>
+<a class="moreinfo" href="#pg-ofind the lost drugs">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m15"><summary><span class="num">15</span><span class="nm">Deposit Cash Into BuckMe</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Deposit some cash into your BuckMe checking account at any ATM.</li>
+</ul>
+<a class="moreinfo" href="#pg-m15">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m16"><summary><span class="num">16</span><span class="nm">Save for the Future</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Keep adding money to your Family Savings to reach the next goal and unlock new BuckMe perks.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Pocket cash caps out — overflow goes to savings automatically. Deposit before it sits.</p>
+<a class="moreinfo" href="#pg-m16">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m17"><summary><span class="num">17</span><span class="nm">Day Release</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Kat and Mattia invite Jason and Lucia out for a day of partying, starting at the Rusty Anchor.</li>
+</ul>
+<a class="moreinfo" href="#pg-m17">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="oclock out"><summary><span class="num"></span><span class="nm">Clock Out</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia finished work early and needs a ride home before 4pm.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> In-game clock matters here — if you're mid-something, do this one first.</p>
+<a class="moreinfo" href="#pg-oclock out">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-clock-out-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m18"><summary><span class="num">18</span><span class="nm">Clear Skies</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Brian has a job for Jason and Donnie that starts in Southwind.</li>
+</ul>
+<a class="moreinfo" href="#pg-m18">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m19"><summary><span class="num">19</span><span class="nm">Building a Life</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia work on their new home together, and Jason gives Lucia a lesson with a gun.</li>
+</ul>
+<a class="moreinfo" href="#pg-m19">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-building-a-life-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="oring the bell!"><summary><span class="num"></span><span class="nm">Ring the Bell!</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Cal talks Jason into a few drinks at the Rusty Anchor, and the night ends with Jason making sure his friend gets home in one piece.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Has to happen before Swamped — it vanishes if you push the story past it.</p>
+<a class="moreinfo" href="#pg-oring the bell!">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m20"><summary><span class="num">20</span><span class="nm">Swamped</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Brian asks Jason to meet him at the marina before heading out to see the Kingfishers.</li>
+</ul>
+<a class="moreinfo" href="#pg-m20">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-swamped-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m21"><summary><span class="num">21</span><span class="nm">Don Gone</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Brian sends Jason to clear out Donnie's trailer in Key Lento.</li>
+</ul>
+<a class="moreinfo" href="#pg-m21">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="odonnie's lost drugs"><summary><span class="num"></span><span class="nm">Donnie's Lost Drugs</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Donnie's boat sank off Corsair Key with drugs still on board, and Brian wants them back.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Dive spots off Corsair Key — bring a boat, the signals are deep.</p>
+<a class="moreinfo" href="#pg-odonnie's lost drugs">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m22"><summary><span class="num">22</span><span class="nm">Recalibration</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Cal is going through a hard time, so Jason and Lucia try to cheer him up.</li>
+</ul>
+<a class="moreinfo" href="#pg-m22">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m23"><summary><span class="num">23</span><span class="nm">Tourist Trap</span><span class="tag ponr">POINT OF NO RETURN</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Mattia offers Jason and Lucia a simple job that could lead to well-paid work.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Point of no return: finish every Chapter 1 missable (both Shirley jobs, Ring the Bell, Meditate) BEFORE this. Then make a manual save.</p>
+<a class="moreinfo" href="#pg-m23">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m24"><summary><span class="num">24</span><span class="nm">Home Sweet Home</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia goes back to Jason's house to collect some of his things before the two of them skip town.</li>
+</ul>
+<a class="moreinfo" href="#pg-m24">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="m25"><summary><span class="num">25</span><span class="nm">Discharge Time</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia heads to Vice City Hospital, but trouble is waiting for her there.</li>
+</ul>
+<a class="moreinfo" href="#pg-m25">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-discharge-time-walkthrough">written guide &#8599;</a></div></details></div></section>
+<section class="chap"><h2 class="ch reveal">CHAPTER 2 · PARADISE LOST</h2><div class="list"><details class="m" id="m26"><summary><span class="num">26</span><span class="nm">What's in the Bag?</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia wake up in a Port Gellhorn motel and finally take a look inside the bag.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Welcome to the money half of the game. Whatever's in there funds Chapter 2 — don't blow it.</p>
+<a class="moreinfo" href="#pg-m26">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m27"><summary><span class="num">27</span><span class="nm">Ambulance Chaser</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The ambulance from the hospital escape is still nearby, and Lucia needs to get rid of it before the cops find it.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lose the heat BEFORE driving it anywhere near a body of water.</p>
+<a class="moreinfo" href="#pg-m27">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m28"><summary><span class="num">28</span><span class="nm">Play Nurse</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Keep checking in on Jason at the motel until he's back on his feet.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Multiple visits — sleep or do side work between check-ins instead of idling.</p>
+<a class="moreinfo" href="#pg-m28">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m29"><summary><span class="num">29</span><span class="nm">Overnight Charges</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Go to the motel's front desk and find out how much is owed for the room.</li>
+</ul>
+<a class="moreinfo" href="#pg-m29">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m30"><summary><span class="num">30</span><span class="nm">Just Moved In</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Pick up some supplies from the Alpha convenience store near the motel.</li>
+</ul>
+<a class="moreinfo" href="#pg-m30">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m31"><summary><span class="num">31</span><span class="nm">Girls' Trip</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason needs painkillers to recover from his surgery, so Lucia asks around the motel.</li>
+</ul>
+<a class="moreinfo" href="#pg-m31">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough">written guide &#8599;</a></div></details>
+<details class="m" id="opick up a gun"><summary><span class="num"></span><span class="nm">Pick Up a Gun</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Head to Gellhorn Outfitters to buy a gun or grab one of your weapons from the locker.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Your Chapter 1 locker is still here — free guns beat bought guns.</p>
+<a class="moreinfo" href="#pg-opick up a gun">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m32"><summary><span class="num">32</span><span class="nm">Moses</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Vicki said a mechanic named Moses could set Lucia up with a ride, so take a low-key car to his shop.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> 'Low-key' means it — arrive in something boring, not a supercar.</p>
+<a class="moreinfo" href="#pg-m32">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m33"><summary><span class="num">33</span><span class="nm">New Look</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Visit the Pearl House Hair Salon to give Lucia a new hairstyle.</li>
+</ul>
+<a class="moreinfo" href="#pg-m33">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m34"><summary><span class="num">34</span><span class="nm">How Do I Look?</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Buy Lucia some new clothes, or pick them up cheap at Bargain World.</li>
+</ul>
+<a class="moreinfo" href="#pg-m34">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m35"><summary><span class="num">35</span><span class="nm">Got Pills? (Painkiller Supplier)</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Dunk will call when he has a lead on some painkillers for Jason.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> If the call won't come, sleep or run a side job — missions can stall until you do something else.</p>
+<a class="moreinfo" href="#pg-m35">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m36"><summary><span class="num">36</span><span class="nm">Daily Driver</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Moses wants an '82 Canis Crawler taken back from some clients who didn't pay.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The Crawler is an off-roader — take the back way, the road route is watched.</p>
+<a class="moreinfo" href="#pg-m36">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m37"><summary><span class="num">37</span><span class="nm">Behind on Payments</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Linda is holding the necklace as collateral until the $900 owed for the motel room is paid.</li>
+</ul>
+<a class="moreinfo" href="#pg-m37">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m38"><summary><span class="num">38</span><span class="nm">Slam Dunk</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Go to Dunk's trailer and find out how he plans to get stronger painkillers for Jason.</li>
+</ul>
+<a class="moreinfo" href="#pg-m38">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m39"><summary><span class="num">39</span><span class="nm">Breakfast Run</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Head back to the motel to check how Jason's doing.</li>
+</ul>
+<a class="moreinfo" href="#pg-m39">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m40"><summary><span class="num">40</span><span class="nm">Coffee Break</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>After their string of stick-ups, Jason and Lucia sit down over coffee to plan their next move.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> From this mission on you can switch between Jason and Lucia by holding right on the D-pad. Partner orders too.</p>
+<a class="moreinfo" href="#pg-m40">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m41"><summary><span class="num">41</span><span class="nm">Prepare for Vice City</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Make at least $15,000 while Dre'Quan sorts out a place to stay in Vice City.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The story's first hard money gate — $15,000. Bank it in Family Savings so you can't spend it by accident. Avery Pawn and Kingpin Bowling are right here if you're short.</p>
+<a class="moreinfo" href="#pg-m41">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="othrillbillies"><summary><span class="num"></span><span class="nm">Thrillbillies</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>There's prize money to be won at the Thrillbilly Mud Club for anyone willing to get dirty.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Pays well AND it's the door to Billy's whole questline.</p>
+<a class="moreinfo" href="#pg-othrillbillies">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="otwist wrist, smash, "><summary><span class="num"></span><span class="nm">Twist Wrist, Smash, Grab</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Billy is planning a job and needs one more rider to join his crew.</li>
+</ul>
+<a class="moreinfo" href="#pg-otwist wrist, smash, ">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="ohit avery pawn"><summary><span class="num"></span><span class="nm">Hit Avery Pawn</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia suggests hitting Avery Pawn in Port Gellhorn together, a shop full of valuables.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Fast money for the $15k gate.</p>
+<a class="moreinfo" href="#pg-ohit avery pawn">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="ohit kingpin bowling"><summary><span class="num"></span><span class="nm">Hit Kingpin Bowling</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The bowling alley has been taken over by Kolt &amp; Associates and looks like a good next target.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Same — good money, low heat if you're clean about it.</p>
+<a class="moreinfo" href="#pg-ohit kingpin bowling">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="oimpounded vehicle"><summary><span class="num"></span><span class="nm">Impounded Vehicle</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia's car has been impounded and she needs to get it back.</li>
+</ul>
+<a class="moreinfo" href="#pg-oimpounded vehicle">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m42"><summary><span class="num">42</span><span class="nm">Afternoon Delight</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Vicki wants to rob her boss at Delights and split the cash.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Take the $20k, skip the car he offers — the car's worth almost nothing and the cash has no violent profile attached.</p>
+<a class="moreinfo" href="#pg-m42">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m43"><summary><span class="num">43</span><span class="nm">Checking Out</span><span class="tag ponr">POINT OF NO RETURN</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>When they're ready, Jason and Lucia pack up and leave the motel to meet Dre'Quan in Vice City.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Chapter 2 point of no return. Manual save here: it's the last stop before Vice City.</p>
+<a class="moreinfo" href="#pg-m43">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details></div></section>
+<section class="chap"><h2 class="ch reveal">CHAPTER 3 · T**S ASS DRUG MONEY</h2><div class="list"><details class="m" id="m44"><summary><span class="num">44</span><span class="nm">Welcome to Vice City</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia arrive in Vice City and look up Jason's old friend Dre'Quan.</li>
+</ul>
+<a class="moreinfo" href="#pg-m44">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m45"><summary><span class="num">45</span><span class="nm">Dealer's Choice</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Boobie says Jason owes him a favor for the apartment and sends him on a drug deal with Dre'Quan.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Jason-only. If you're on Lucia, switch first.</p>
+<a class="moreinfo" href="#pg-m45">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m46"><summary><span class="num">46</span><span class="nm">Meet the Heders</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia go on a double date with Brian and Lori Heder.</li>
+</ul>
+<a class="moreinfo" href="#pg-m46">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m47"><summary><span class="num">47</span><span class="nm">Dubious Provenance</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia take the statue to an antique store in Capri to find out what it really is.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> After this one Yasmani hands you the snap gun — silent lockpicking for the rest of the game. Story-locked, can't get it earlier.</p>
+<a class="moreinfo" href="#pg-m47">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m48"><summary><span class="num">48</span><span class="nm">Mami Knows Best</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia catches up with her mom, Mia, who has just opened her own real estate business.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m48">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="oget your wheels"><summary><span class="num"></span><span class="nm">Get Your Wheels</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Get yourself a set of wheels in Vice City.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Mod shop it. You'll be driving this thing all chapter.</p>
+<a class="moreinfo" href="#pg-oget your wheels">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m49"><summary><span class="num">49</span><span class="nm">Tyrone</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason goes to see Tyrone about some work.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Jason-only.</p>
+<a class="moreinfo" href="#pg-m49">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m50"><summary><span class="num">50</span><span class="nm">Here, Kitty Kitty</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason tracks down a man named Charles to find out where Kitty Litter comes from.</li>
+</ul>
+<a class="moreinfo" href="#pg-m50">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m51"><summary><span class="num">51</span><span class="nm">Send Money to Lorena</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Send some money to Lorena.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Do the money drop the moment it's marked — these stack with Send More Money and stall the chapter if you sit on them.</p>
+<a class="moreinfo" href="#pg-m51">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m52"><summary><span class="num">52</span><span class="nm">Car Service</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia steals a car for Raul.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only. Insurance bumpers off the car first if it's damaged, Raul checks.</p>
+<a class="moreinfo" href="#pg-m52">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m53"><summary><span class="num">53</span><span class="nm">Send More Money to Lorena</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Send another payment to Lorena.</li>
+</ul>
+<a class="moreinfo" href="#pg-m53">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m54"><summary><span class="num">54</span><span class="nm">Top Billing</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason, Lucia and Dre'Quan go to see the Real Dimez in concert.</li>
+</ul>
+<a class="moreinfo" href="#pg-m54">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m55"><summary><span class="num">55</span><span class="nm">Boobie Time</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason spends some time driving Boobie around Vice City.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Chauffeur chapter. Enjoy it, it's the calm before the heist prep.</p>
+<a class="moreinfo" href="#pg-m55">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m56"><summary><span class="num">56</span><span class="nm">Yasmani's Jewelry Jobs</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Hit a series of jewelry stores around Vice City and sell the loot to Yasmani.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Stealth-clear each store: snap gun the doors quietly, no alarms, higher payout and way less heat. Sell everything to Yasmani before starting the next one.</p>
+<a class="moreinfo" href="#pg-m56">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m57"><summary><span class="num">57</span><span class="nm">First Impressions</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia meet Raul for the first time.</li>
+</ul>
+<a class="moreinfo" href="#pg-m57">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m58"><summary><span class="num">58</span><span class="nm">Caught Slipping</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia have to stop a burglary.</li>
+</ul>
+<a class="moreinfo" href="#pg-m58">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m59"><summary><span class="num">59</span><span class="nm">Crosstown Traffic</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia tails a gang member for Raul, while Jason goes to meet Karim.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Keep 2-3 car lengths on the tail. If he turns, cross over and parallel his street.</p>
+<a class="moreinfo" href="#pg-m59">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m60"><summary><span class="num">60</span><span class="nm">Credit Check</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Raul invites Jason and Lucia to his base to meet his crew.</li>
+</ul>
+<a class="moreinfo" href="#pg-m60">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m61"><summary><span class="num">61</span><span class="nm">Clonin' Keys, Makin' Gs</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia steal a high-end Zorrusso for Randy.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The Zorrusso is loud in a bad way — take it out of the garage at low speed, no burnouts.</p>
+<a class="moreinfo" href="#pg-m61">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="orace against yago"><summary><span class="num"></span><span class="nm">Race Against Yago</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Take on Yago in a race.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Time-sensitive and gone forever if you skip it. It shows up right around here.</p>
+<a class="moreinfo" href="#pg-orace against yago">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m62"><summary><span class="num">62</span><span class="nm">Sinfrontera National Bank</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia scope out a bank as preparations for a big heist begin.</li>
+</ul>
+<a class="moreinfo" href="#pg-m62">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m63"><summary><span class="num">63</span><span class="nm">Security Expert</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia meet a security expert who could help with the heist.</li>
+</ul>
+<a class="moreinfo" href="#pg-m63">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m64"><summary><span class="num">64</span><span class="nm">Heist Planning</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Raul is assembling a crew to rob the Sinfrontera National Bank, and there's plenty of prep work to do first.</li>
+</ul>
+<a class="moreinfo" href="#pg-m64">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m65"><summary><span class="num">65</span><span class="nm">Ride or Die</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason helps out Dre'Quan.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Jason-only.</p>
+<a class="moreinfo" href="#pg-m65">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m66"><summary><span class="num">66</span><span class="nm">Company Property</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia meet Brian and help with a weapons shipment.</li>
+</ul>
+<a class="moreinfo" href="#pg-m66">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m67"><summary><span class="num">67</span><span class="nm">The Missing Link</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia meets Andrea, and the trail leads her to a cockfight.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m67">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m68"><summary><span class="num">68</span><span class="nm">Safe Word</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia steals a practice safe and learns a new skill.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The drilling minigame: listen for the change in tone, don't watch the dial. It's the same skill the real heist uses.</p>
+<a class="moreinfo" href="#pg-m68">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m69"><summary><span class="num">69</span><span class="nm">Cooties</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia helps shoot a music video.</li>
+</ul>
+<a class="moreinfo" href="#pg-m69">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m70"><summary><span class="num">70</span><span class="nm">South Leonida Real Estate</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia meets up with Mia again and has another run-in with the M7 gang.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m70">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="opick up shayna"><summary><span class="num"></span><span class="nm">Pick Up Shayna</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Someone needs Lucia to pick them up.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only and time-sensitive. Do it the hour it appears.</p>
+<a class="moreinfo" href="#pg-opick up shayna">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m71"><summary><span class="num">71</span><span class="nm">Hidden Charges</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia get the explosives ready for the heist.</li>
+</ul>
+<a class="moreinfo" href="#pg-m71">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m72"><summary><span class="num">72</span><span class="nm">Bricked Up</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia do some work for Boobie.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Secret worth keeping: Raymond's golden Draco can be yours during this mission if you take the hidden step to keep it. Also try grabbing it before the cops phase — it's a whole loadout for Chapter 4.</p>
+<a class="moreinfo" href="#pg-m72">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m73"><summary><span class="num">73</span><span class="nm">The Cartel Heist</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The plan is set and it is time to hit the bank.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The mid-game setpiece. Manual save before you start. Inside, keep the crew moving — the vault timer is generous but the alarm response isn't. Shoot legs, not heads: wounded guards don't spike your rep.</p>
+<a class="moreinfo" href="#pg-m73">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details></div></section>
+<section class="chap"><h2 class="ch reveal">CHAPTER 4 · VICE CITY, BABY</h2><div class="list"><details class="m" id="m74"><summary><span class="num">74</span><span class="nm">Ocean Beach</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia set up shop in Ocean Beach.</li>
+</ul>
+<a class="moreinfo" href="#pg-m74">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m75"><summary><span class="num">75</span><span class="nm">Another Life</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia thinks back on her past.</li>
+</ul>
+<a class="moreinfo" href="#pg-m75">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="opool day"><summary><span class="num"></span><span class="nm">Pool Day</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Time for a day at the pool.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Easy relationship points, gone once the chapter moves.</p>
+<a class="moreinfo" href="#pg-opool day">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="oattend eddie acosta'"><summary><span class="num"></span><span class="nm">Attend Eddie Acosta's Party</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Eddie Acosta is throwing a party, and you're invited.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> One-shot invite. It also unlocks Eddie's whole questline.</p>
+<a class="moreinfo" href="#pg-oattend eddie acosta'">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m76"><summary><span class="num">76</span><span class="nm">Company Cars</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia pick up some new wheels.</li>
+</ul>
+<a class="moreinfo" href="#pg-m76">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m77"><summary><span class="num">77</span><span class="nm">Lawyer Up</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia meet a lawyer, Abe Gonzalez.</li>
+</ul>
+<a class="moreinfo" href="#pg-m77">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m78"><summary><span class="num">78</span><span class="nm">Party Hard</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia work personal security for a celebrity.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Bouncer rules: get between the problem and the client, don't chase.</p>
+<a class="moreinfo" href="#pg-m78">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m79"><summary><span class="num">79</span><span class="nm">Heavy Lifting</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia have a delivery to make.</li>
+</ul>
+<a class="moreinfo" href="#pg-m79">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="oit's a date!"><summary><span class="num"></span><span class="nm">It's a Date!</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Time for a date night.</li>
+</ul>
+<a class="moreinfo" href="#pg-oit's a date!">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m80"><summary><span class="num">80</span><span class="nm">Photo/Shoot</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason, Lucia and Dre'Quan shoot a promo.</li>
+</ul>
+<a class="moreinfo" href="#pg-m80">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="obad driver!"><summary><span class="num"></span><span class="nm">Bad Driver!</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Track down Felipe.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Felipe's location moves — check the closest garage icon, not the pin's first spot.</p>
+<a class="moreinfo" href="#pg-obad driver!">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="odre'quan's gift"><summary><span class="num"></span><span class="nm">Dre'Quan's Gift</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>An optional gift waiting for you.</li>
+</ul>
+<a class="moreinfo" href="#pg-odre'quan's gift">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m81"><summary><span class="num">81</span><span class="nm">Making Gainz</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Raul has a plan, and Lucia hits the gym to get to know someone new.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m81">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m82"><summary><span class="num">82</span><span class="nm">Blood Sweat and Gear</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia trains on the Trauma Floor for the first time, under the eyes of Kordell's crew.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m82">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m83"><summary><span class="num">83</span><span class="nm">Too Much Baggage</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason scopes out the airport and does some baggage handling.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Jason-only. The hidden package is behind the toilet in the staff area — that's not a joke, that's where it is.</p>
+<a class="moreinfo" href="#pg-m83">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m84"><summary><span class="num">84</span><span class="nm">Watch It</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Dre'Quan meet a club owner.</li>
+</ul>
+<a class="moreinfo" href="#pg-m84">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m85"><summary><span class="num">85</span><span class="nm">Cash Injections</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia hangs out with Nate and helps out an associate.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m85">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m86"><summary><span class="num">86</span><span class="nm">Amateur Hour</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia helps Cisco confront a director.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m86">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m87"><summary><span class="num">87</span><span class="nm">Dirty Work</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia deal with Raina and make some new inroads.</li>
+</ul>
+<a class="moreinfo" href="#pg-m87">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m88"><summary><span class="num">88</span><span class="nm">Adventures in Babysitting</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason works nightclub security for Andrés.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Jason-only. Longest stealth/security mission of the chapter — clear route in your head before the guests arrive.</p>
+<a class="moreinfo" href="#pg-m88">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="othis is a free call "><summary><span class="num"></span><span class="nm">This is a Free Call From… (Pick up Shayna)</span><span class="tag miss">MISSABLE</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Shayna needs a ride.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only, time-sensitive — the call expires. (Listed at the end of Chapter 3 above too; whichever fires first.)</p>
+<a class="moreinfo" href="#pg-othis is a free call ">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m89"><summary><span class="num">89</span><span class="nm">Fresh Evidence</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Dre'Quan go after some blackmail material.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The golden KZ-59 is behind the secret door in the mansion — get past the tiger first, then don't leave without the rifle.</p>
+<a class="moreinfo" href="#pg-m89">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m90"><summary><span class="num">90</span><span class="nm">Power Play</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Help out Kordell's crew and gather some intel.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m90">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m91"><summary><span class="num">91</span><span class="nm">Child's Play</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Something comes up involving Rafa, and Jason and Lucia step in to help out an acquaintance.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Scout with the binoculars before you move — the rescue route is cleaner than it looks from ground level.</p>
+<a class="moreinfo" href="#pg-m91">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m92"><summary><span class="num">92</span><span class="nm">Headliners</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The Dimez perform at VYB, and Jason and Lucia help with the launch party.</li>
+</ul>
+<a class="moreinfo" href="#pg-m92">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m93"><summary><span class="num">93</span><span class="nm">Close Surveillance</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason uses a spy drone to keep an eye on some bodybuilders.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Drone altitude is your friend: high enough to see, low enough to read faces when the game asks you to ID someone.</p>
+<a class="moreinfo" href="#pg-m93">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m94"><summary><span class="num">94</span><span class="nm">Delivery Method</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason goes undercover to help Andrea.</li>
+</ul>
+<a class="moreinfo" href="#pg-m94">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m95"><summary><span class="num">95</span><span class="nm">Team Building</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Lucia meets Kordell and has to prove herself.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Lucia-only.</p>
+<a class="moreinfo" href="#pg-m95">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m96"><summary><span class="num">96</span><span class="nm">Fully Catered</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia steal a catering truck.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The truck is slow. Plan the exit before you start it — one loop around the block costs you the calm getaway.</p>
+<a class="moreinfo" href="#pg-m96">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m97"><summary><span class="num">97</span><span class="nm">VCIA Takedown</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The airport heist is a go.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The Chapter 4 setpiece. Manual save first. The runway escape is about speed, not combat — don't stop to fight the last wave.</p>
+<a class="moreinfo" href="#pg-m97">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m98"><summary><span class="num">98</span><span class="nm">Tie Up Loose Ends</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>After the heist, Jason and Lucia wait to hear from Raul about the hard drive.</li>
+</ul>
+<a class="moreinfo" href="#pg-m98">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="othat's where the mon"><summary><span class="num"></span><span class="nm">That's Where the Money Is…</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Yasmani has a tip about a security van that could lead you straight to a bank vault.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The cafe job: wait at Cafe Orquidea through the meet, then all eight vaults open — up to $205K in one vault. It's the single biggest legal-ish payday in the game.</p>
+<a class="moreinfo" href="#pg-othat's where the mon">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m99"><summary><span class="num">99</span><span class="nm">Sunset</span><span class="tag ponr">POINT OF NO RETURN</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia go looking for answers.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Chapter 4 point of no return. Save here too.</p>
+<a class="moreinfo" href="#pg-m99">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m100"><summary><span class="num">100</span><span class="nm">Starting From Zero</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The final mission of Chapter 4.</li>
+</ul>
+<a class="moreinfo" href="#pg-m100">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details></div></section>
+<section class="chap"><h2 class="ch reveal">CHAPTER 5 · TOP OF THE WORLD, MA</h2><div class="list"><details class="m" id="m101"><summary><span class="num">101</span><span class="nm">Bird in the Hand</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Jason and Lucia boost a new ride.</li>
+</ul>
+<a class="moreinfo" href="#pg-m101">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m102"><summary><span class="num">102</span><span class="nm">Taking Liberties</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>A new plan comes together.</li>
+</ul>
+<a class="moreinfo" href="#pg-m102">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m103"><summary><span class="num">103</span><span class="nm">Doggie Bag</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Meet Vinny and go hunting for some contraband.</li>
+</ul>
+<a class="moreinfo" href="#pg-m103">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m104"><summary><span class="num">104</span><span class="nm">VC Baby</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Mattia gets in touch and asks for help.</li>
+</ul>
+<a class="moreinfo" href="#pg-m104">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m105"><summary><span class="num">105</span><span class="nm">Operation Savage Glory</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>A valuable shipment needs to be recovered.</li>
+</ul>
+<a class="moreinfo" href="#pg-m105">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m106"><summary><span class="num">106</span><span class="nm">Honest Abe</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Time to negotiate a deal with Abe.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Hold your ground in the negotiation — the better the deal you land here, the more the finale pays for it.</p>
+<a class="moreinfo" href="#pg-m106">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m107"><summary><span class="num">107</span><span class="nm">Unfinished Business</span><span class="tag ponr">POINT OF NO RETURN</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The hard drive deal is almost done: tie up loose ends or move ahead with Abe's offer.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> Point of no return. MAKE A MANUAL SAVE before this — the 8 endings are decided by your choices from here on, and two saves let you see more than one.</p>
+<a class="moreinfo" href="#pg-m107">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="opay abe's fee"><summary><span class="num"></span><span class="nm">Pay Abe's Fee</span><span class="tag opt">OPTIONAL</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>Settle what you owe Abe before the finale.</li>
+</ul>
+<a class="moreinfo" href="#pg-opay abe's fee">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m108"><summary><span class="num">108</span><span class="nm">Protective Custody</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The couple work together.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> First of the two ending-deciding missions. Your choice here sets which branch you're on.</p>
+<a class="moreinfo" href="#pg-m108">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details>
+<details class="m" id="m109"><summary><span class="num">109</span><span class="nm">The End of the Road</span><span class="chev">+</span></summary><div class="body"><ul class="instr">
+<li>The final mission of the GTA 6 story.</li>
+</ul>
+<p class="tip"><span class="ttag">PRO TIP</span> The last choice of the game. Endings depend on this, Protective Custody, your relationship meter, Family Savings and your criminal profile — the best ending (Two Years Later) wants a strong relationship, real savings and a clean-ish profile. After the credits the game rewinds to just before the finale, so you can replay for the others.</p>
+<a class="moreinfo" href="#pg-m109">MORE INFO + VIDEO</a>
+<a class="src" href="https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/">written guide &#8599;</a></div></details></div></section>
+  <section class="chap"><h2 class="ch reveal">THE 8 ENDINGS</h2>
+    <p class="instr" style="margin-left:0;padding:10px 0 4px">Eight endings: two on a Vice City construction tower, four on a Keys bridge. Decided by the final choices plus relationship, savings and criminal profile. Spoiler warning on the videos.</p>
+    <div class="vrow" style="margin-top:8px">
+      <a class="moreinfo" style="display:inline-block;padding:10px 16px" href="https://www.youtube.com/watch?v=8j7e3SJ2J0Y">&#9654; ALL 8 ENDINGS EXPLAINED</a>
+      <a class="moreinfo" style="display:inline-block;padding:10px 16px;background:linear-gradient(135deg,var(--teal),#5eead4)" href="https://www.youtube.com/watch?v=IkWvIF1lIqE">&#9654; THE GOOD ENDING RECIPE</a>
+      <a class="vlink" href="https://www.youtube.com/watch?v=RnbdZu5C9d0">&#9654; the 2-saves trick</a>
+      <a class="vlink" href="https://www.youtube.com/watch?v=Mc4d01uTYAk">&#9654; best-ending checklist</a>
+    </div>
+  </section>
+  <section class="chap"><h2 class="ch reveal">WATCH WALL</h2>
+    <p class="instr" style="margin-left:0;padding:10px 0 4px">Full playthroughs if you'd rather watch than read.</p>
+    <div class="vrow" style="margin-top:8px">
+      <a class="moreinfo" style="display:inline-block;padding:10px 16px" href="https://www.youtube.com/watch?v=OlNeESSLbvs">&#9654; FULL GAME WALKTHROUGH 4K</a>
+      <a class="moreinfo" style="display:inline-block;padding:10px 16px;background:linear-gradient(135deg,#8b5cf6,#b47cff)" href="https://www.youtube.com/watch?v=B6ggPAw57DQ">&#9654; ALL 5 CHAPTERS, NO COMMENTARY</a>
+      <a class="vlink" href="https://www.youtube.com/playlist?list=PLCoSUefLJQE4">mission-by-mission playlist</a>
+      <a class="vlink dim" href="https://www.youtube.com/playlist?list=PLPb0S9KmRWMY">story + optional in order</a>
+      <a class="vlink" href="https://www.youtube.com/watch?v=1DRmB2-Ks40">15 tips I wish I knew sooner</a>
+      <a class="vlink" href="https://www.youtube.com/watch?v=7SKiyVxcg6I">easiest money for beginners</a>
+      <a class="vlink" href="https://www.youtube.com/watch?v=ATbIOCdLHyM">10 things to do first</a>
+    </div>
+  </section>
+  <section class="chap"><h2 class="ch reveal">TIKTOK FINDS</h2>
+    <div class="vrow" style="padding:10px 0 4px">
+      <a class="vlink" href="https://www.tiktok.com/discover/too-much-baggage-gta-6-mission-bug">Too Much Baggage guide</a>
+      <a class="vlink" href="https://www.tiktok.com/discover/best-weapon-to-take-in-fresh-evidence-mission">Fresh Evidence golden rifle</a>
+      <a class="vlink" href="https://www.tiktok.com/discover/how-to-do-the-wait-in-the-cafe-mission-g">$205K vault trick</a>
+      <a class="vlink" href="https://www.tiktok.com/discover/should-i-help-or-dont-help-in-the-mission-where-we-have-to-rob-vickys-boss-in-gta-6">Vicki's boss: $20k or car?</a>
+      <a class="vlink" href="https://www.tiktok.com/discover/how-to-do-solo-missions-in-gta-6">Solo missions as Jason or Lucia</a>
+      <a class="vlink" href="https://www.tiktok.com/discover/how-to-skip-gone-fishing-mission-gta-6">Skip &amp; checkpoint rules</a>
+    </div>
+  </section>
+  <section class="chap"><h2 id="bugsec" class="ch reveal">BUGS &amp; FIXES</h2>
+    <p class="instr" style="margin-left:0;padding:10px 0 4px">Stuck where you shouldn't be? These are the known ones and what actually fixes them.</p>
+    <div class="bug reveal"><b>Mission won't start</b><p>Usually it's waiting on a trigger, not broken: a phone call, a text, or a side task you haven't finished. Open the story list with the pink book icon on the map, sleep or run a side quest, and remember some missions need the other character: hold right on the D-pad to switch.</p></div>
+    <div class="bug reveal"><b>No missions on the map at all</b><p>Known bug, fixed by the Nov 30, 2026 title update (930.087.001). Install the newest update (PS5 01.003.001 / Xbox 1.0.3.1), fully close the game from the console menu ("Close Game" / "Quit"; rest mode and quick resume don't count), then reload your save.</p></div>
+    <div class="bug reveal"><b>Stuck mid-mission</b><p>Pause and pick "Quit Mission" on the right side of the pause menu. You land back in free roam and can restart the mission later. If a checkpoint keeps failing you, back your save up to a new slot outside the mission first.</p></div>
+    <div class="bug reveal"><b>Coming Home softlock (Xbox Series X|S)</b><p>The pool-break shot with Mattia sometimes doesn't register. Restart the mission from the mission menu; if it keeps happening, report the exact spot to Rockstar Support with your console and game version.</p></div>
+    <div class="bug reveal"><b>Missing phone calls after an update</b><p>The problem is in the save file, not the install: reinstalling doesn't bring calls back. Never delete your save data. Keep the affected save in its own slot and load an earlier save if you have one.</p></div>
+    <div class="bug reveal"><b>Found a bug on this site?</b><p>Wrong info, dead video, missing mission? <a href="https://github.com/willgoldmann/mission-six/issues/new" target="_blank" rel="noopener" id="bugmail">Send a bug report</a> and it gets fixed.</p></div>
+  </section>
+  <div class="noresult" id="nr">No mission by that name. Try a shorter word, or scroll the chapters.</div>
+  <footer>Mission Six is an unofficial fan-made mission guide for Grand Theft Auto VI, compiled from public walkthroughs and community videos. Not affiliated with Rockstar Games. All videos belong to their creators. Updated Dec 29, 2026.</footer>
+</div>
+<div class="pg" id="pg"><div class="pgwrap">
+  <div class="pgtop"><a class="back" href="#home">&#8592; All missions</a><span class="pgch" id="pgch"></span></div>
+  <h2 id="pgt"></h2>
+  <div class="vbig" id="pgv"></div>
+  <p class="lbl" id="pglbl">INSTRUCTIONS</p>
+  <div id="pgbody"></div>
+  <p class="tip" id="pgtip" style="display:none"></p>
+  <div class="vrow" id="pglinks"></div>
+</div></div>
+<script>
+var MD = [{"id": "m1", "t": "Prologue", "ch": "PROLOGUE", "badge": "", "bl": ["Lucia meets with a prison counselor to talk about her arrest and her chances of early release."], "steps": [["Talk to your cell mates", "Turn around, zoom in on your cell mates and talk. Lucia starts at her cell window."], ["Go with the prison guard", "Guard \"CO Wilson\" opens your cell and escorts you to the counselor's office. He stops in the common area to take a call in the left corner, then keep following him to the corridor and office. Cutscene plus a flashback of Lucia's crimes, which you replay."], ["Threaten the teller and grab the cash", "Flashback: a Payday Loan stick-up in a coffee shop. Aim at the teller, threaten him, grab the cash he puts out. A bystander grabs Lucia, mash the QTE to shrug him off."], ["Lose the cops", "You can't. The flashing blue/red circle on the minimap is the search area, and the game cuts back to the counselor's office by design."], ["Return to the coffee shop", "Walk back toward the pin. Lucia gets arrested no matter what. She went back for her baby Tommy, left in the coffee shop, who was reported and taken by child welfare. That's the engine of her whole story: get out, get him back."]], "tip": "It's built so you CAN'T lose the cops — the escape loops back into the story. Just enjoy the flashback.", "vid": "Zh6VrJuW_i8", "walk": "https://www.powerpyx.com/gta-6-prologue-walkthrough"}, {"id": "m2", "t": "Gone Fishing", "ch": "CHAPTER 1", "badge": "", "bl": ["A smuggling run with Cal and Donnie goes wrong, and Jason has to head into Kingfishers territory in Pelican Valley."], "steps": [["Follow the plane and collect the packages", "Cutscene: Jason and Cal on a boat while pilot Donnie drops drug packages into the ocean. Drive after the plane and slow near the packages so Cal scoops them."], ["Scope the deal with the binoculars", "Follow the pink minimap line to the swamps, open the weapon wheel, take the binoculars, zoom on the docks. Donnie is meeting the Kingfishers gang. It goes bad and they take him."], ["Search the camp for Donnie", "Dock the boat and go in solo. Full stealth works: crouch-walk (hold the stick to move quicker, enemies only hear you up close), grab enemies from behind and tap to put them to sleep. Work toward the far end of the camp."], ["Get into the shack and untie Donnie", "The front door works, wait for the roamer to move off. Untie Donnie. A brute walks in, fist-fight him (strike, block), take the Zombix he leaves and grab a weapon."], ["Head to the plane", "Weapons free from here. On the way, duck into the white-and-red trailer on the left: Donnie shouts that the cash is inside. Clear the enemy, take the cash. It's missable within the mission and it feeds your Professional reputation."], ["Get in the sea plane", "Shoot through or sprint and heal with Zombix (carry up to 5, restock at convenience stores)."], ["Fly back to Brian's marina", "Slow down to land on the water, then drive to the marker. Cutscene: meet Brian Heder, the boss who runs smuggling and real estate. Jason is his fixer."]], "tip": "Sneak the camp instead of shooting for a Professional rep bump — crouch-walk fast with the stick, grab enemies from behind. Grab the cash in the white and red trailer on the way to the plane, it's missable inside the mission.", "vid": "fAMVAvZ2DRs", "walk": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough"}, {"id": "oget shirley's rum", "t": "Get Shirley's Rum", "ch": "CHAPTER 1", "badge": "OPT MISS", "bl": ["Jason's neighbor Shirley is thirsty for rum and asks him to pick some up from the store."], "steps": null, "tip": "Gone for good once you leave Chapter 1. Two minutes of work, grab it.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough"}, {"id": "osteal the scooter", "t": "Steal the Scooter", "ch": "CHAPTER 1", "badge": "OPT MISS", "bl": ["Shirley has an unusual plan involving her neighbor's mobility scooter."], "steps": null, "tip": "Chapter 1 exclusive too. Do both Shirley jobs back to back.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough"}, {"id": "m3", "t": "Gear Up", "ch": "CHAPTER 1", "badge": "", "bl": ["Jason visits the local Ammu-Nation to pick up a new longarm."], "steps": null, "tip": "Stock up on Zombix here and at every convenience store after — carry 5.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough"}, {"id": "m4", "t": "Unwanted Attention", "ch": "CHAPTER 1", "badge": "", "bl": ["Cal and Jason head to Hamlet to recover a payment owed to Brian from the police impound."], "steps": null, "tip": "The impound lot wants stealth more than bullets. Cops see everything.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough"}, {"id": "m5", "t": "Lab Fees", "ch": "CHAPTER 1", "badge": "", "bl": ["Jason collects Brian's rent from a gift shop that hides more than souvenirs."], "steps": null, "tip": "What's behind the gift shop counter pays better than the rent. Look around before you leave.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough"}, {"id": "m6", "t": "Pipework", "ch": "CHAPTER 1", "badge": "", "bl": ["While collecting rent from Mandy, one of Brian's tenants, Jason ends up doing some home repairs."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough"}, {"id": "m7", "t": "Just a Scratch", "ch": "CHAPTER 1", "badge": "", "bl": ["Jason takes his battered Ganado to Joey at Coastal Auto Care for some much-needed repairs."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough"}, {"id": "m8", "t": "Hey Arnold!", "ch": "CHAPTER 1", "badge": "", "bl": ["Brian's long-time broker Arnold has stopped answering, and Jason and Cal help track him down."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough"}, {"id": "m9", "t": "Island Dreams", "ch": "CHAPTER 1", "badge": "", "bl": ["Kenton needs Jason to lead a bachelor party on a dive to a shipwreck, with some treasure hunting on the side."], "steps": null, "tip": "The treasure near the wreck is easy to miss — sweep the reef in a slow circle before surfacing. And study fish with the binoculars while you're down there, it counts toward 100%.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough"}, {"id": "m10", "t": "Feng Shui", "ch": "CHAPTER 1", "badge": "", "bl": ["Jason and Cal hang out at home and rearrange the furniture before Lucia arrives."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough"}, {"id": "opick up groceries", "t": "Pick Up Groceries", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Buy some groceries and bring them home before Lucia arrives."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough"}, {"id": "obuy flowers", "t": "Buy Flowers", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Order some flowers for Lucia and have them delivered to the house."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough"}, {"id": "obuy lucia a necklace", "t": "Buy Lucia a Necklace", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Buy Lucia a necklace from The Siren's Chest jewelry store as a gift."], "steps": null, "tip": "Gifts here feed the relationship meter that decides your endings later. Do them.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough"}, {"id": "oget the chop", "t": "Get The Chop", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Visit Barnacle Beauties to get a new haircut or tidy up your beard."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough"}, {"id": "oget lucia's clothes", "t": "Get Lucia's Clothes", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Lucia asks Jason to collect some clothes from her friend Andy at the Manatee's Rest bar."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough"}, {"id": "ocatch a bigger fish", "t": "Catch a Bigger Fish", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Cal bets Jason he can't land a stoplight parrotfish heavier than 2 lbs."], "steps": null, "tip": "Fish at dawn or dusk, bigger bites come in low light.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m11", "t": "Coming Home", "ch": "CHAPTER 1", "badge": "", "bl": ["Lucia is getting out of Hamlet Correctional and needs a ride home."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough"}, {"id": "m12", "t": "Clean Up After Donnie", "ch": "CHAPTER 1", "badge": "", "bl": ["A lost package from Donnie's botched delivery is sending a signal near a fishing spot in Hamlet."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough"}, {"id": "m13", "t": "Buck Me", "ch": "CHAPTER 1", "badge": "", "bl": ["Lucia needs a bank account for her community service pay, so Jason meets her at the Fleeca bank."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough"}, {"id": "m14", "t": "Down to Earth", "ch": "CHAPTER 1", "badge": "", "bl": ["Brian wants Jason at the marina for a new job, and Lucia decides to come along."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough"}, {"id": "omeditate with lucia", "t": "Meditate with Lucia", "ch": "CHAPTER 1", "badge": "OPT MISS", "bl": ["Lucia invites Jason to take a moment and meditate with her at his house."], "steps": null, "tip": "Relationship points you can't get back. Take the five quiet minutes.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "ofind the lost drugs", "t": "Find the Lost Drugs", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Follow the signals and search four areas of the swamp for lost drug packages."], "steps": null, "tip": "Four signals, four packages — do them in one sweep so you don't re-drive the swamp.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough"}, {"id": "m15", "t": "Deposit Cash Into BuckMe", "ch": "CHAPTER 1", "badge": "", "bl": ["Deposit some cash into your BuckMe checking account at any ATM."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough"}, {"id": "m16", "t": "Save for the Future", "ch": "CHAPTER 1", "badge": "", "bl": ["Keep adding money to your Family Savings to reach the next goal and unlock new BuckMe perks."], "steps": null, "tip": "Pocket cash caps out — overflow goes to savings automatically. Deposit before it sits.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough"}, {"id": "m17", "t": "Day Release", "ch": "CHAPTER 1", "badge": "", "bl": ["Kat and Mattia invite Jason and Lucia out for a day of partying, starting at the Rusty Anchor."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough"}, {"id": "oclock out", "t": "Clock Out", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Lucia finished work early and needs a ride home before 4pm."], "steps": null, "tip": "In-game clock matters here — if you're mid-something, do this one first.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-clock-out-walkthrough"}, {"id": "m18", "t": "Clear Skies", "ch": "CHAPTER 1", "badge": "", "bl": ["Brian has a job for Jason and Donnie that starts in Southwind."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough"}, {"id": "m19", "t": "Building a Life", "ch": "CHAPTER 1", "badge": "", "bl": ["Jason and Lucia work on their new home together, and Jason gives Lucia a lesson with a gun."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-building-a-life-walkthrough"}, {"id": "oring the bell!", "t": "Ring the Bell!", "ch": "CHAPTER 1", "badge": "OPT MISS", "bl": ["Cal talks Jason into a few drinks at the Rusty Anchor, and the night ends with Jason making sure his friend gets home in one piece."], "steps": null, "tip": "Has to happen before Swamped — it vanishes if you push the story past it.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m20", "t": "Swamped", "ch": "CHAPTER 1", "badge": "", "bl": ["Brian asks Jason to meet him at the marina before heading out to see the Kingfishers."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-swamped-walkthrough"}, {"id": "m21", "t": "Don Gone", "ch": "CHAPTER 1", "badge": "", "bl": ["Brian sends Jason to clear out Donnie's trailer in Key Lento."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough"}, {"id": "odonnie's lost drugs", "t": "Donnie's Lost Drugs", "ch": "CHAPTER 1", "badge": "OPT", "bl": ["Donnie's boat sank off Corsair Key with drugs still on board, and Brian wants them back."], "steps": null, "tip": "Dive spots off Corsair Key — bring a boat, the signals are deep.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough"}, {"id": "m22", "t": "Recalibration", "ch": "CHAPTER 1", "badge": "", "bl": ["Cal is going through a hard time, so Jason and Lucia try to cheer him up."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough"}, {"id": "m23", "t": "Tourist Trap", "ch": "CHAPTER 1", "badge": "PONR", "bl": ["Mattia offers Jason and Lucia a simple job that could lead to well-paid work."], "steps": null, "tip": "Point of no return: finish every Chapter 1 missable (both Shirley jobs, Ring the Bell, Meditate) BEFORE this. Then make a manual save.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough"}, {"id": "m24", "t": "Home Sweet Home", "ch": "CHAPTER 1", "badge": "", "bl": ["Lucia goes back to Jason's house to collect some of his things before the two of them skip town."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough"}, {"id": "m25", "t": "Discharge Time", "ch": "CHAPTER 1", "badge": "", "bl": ["Lucia heads to Vice City Hospital, but trouble is waiting for her there."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-discharge-time-walkthrough"}, {"id": "m26", "t": "What's in the Bag?", "ch": "CHAPTER 2", "badge": "", "bl": ["Jason and Lucia wake up in a Port Gellhorn motel and finally take a look inside the bag."], "steps": null, "tip": "Welcome to the money half of the game. Whatever's in there funds Chapter 2 — don't blow it.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m27", "t": "Ambulance Chaser", "ch": "CHAPTER 2", "badge": "", "bl": ["The ambulance from the hospital escape is still nearby, and Lucia needs to get rid of it before the cops find it."], "steps": null, "tip": "Lose the heat BEFORE driving it anywhere near a body of water.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m28", "t": "Play Nurse", "ch": "CHAPTER 2", "badge": "", "bl": ["Keep checking in on Jason at the motel until he's back on his feet."], "steps": null, "tip": "Multiple visits — sleep or do side work between check-ins instead of idling.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m29", "t": "Overnight Charges", "ch": "CHAPTER 2", "badge": "", "bl": ["Go to the motel's front desk and find out how much is owed for the room."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m30", "t": "Just Moved In", "ch": "CHAPTER 2", "badge": "", "bl": ["Pick up some supplies from the Alpha convenience store near the motel."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m31", "t": "Girls' Trip", "ch": "CHAPTER 2", "badge": "", "bl": ["Jason needs painkillers to recover from his surgery, so Lucia asks around the motel."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough"}, {"id": "opick up a gun", "t": "Pick Up a Gun", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["Head to Gellhorn Outfitters to buy a gun or grab one of your weapons from the locker."], "steps": null, "tip": "Your Chapter 1 locker is still here — free guns beat bought guns.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m32", "t": "Moses", "ch": "CHAPTER 2", "badge": "", "bl": ["Vicki said a mechanic named Moses could set Lucia up with a ride, so take a low-key car to his shop."], "steps": null, "tip": "'Low-key' means it — arrive in something boring, not a supercar.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m33", "t": "New Look", "ch": "CHAPTER 2", "badge": "", "bl": ["Visit the Pearl House Hair Salon to give Lucia a new hairstyle."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m34", "t": "How Do I Look?", "ch": "CHAPTER 2", "badge": "", "bl": ["Buy Lucia some new clothes, or pick them up cheap at Bargain World."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m35", "t": "Got Pills? (Painkiller Supplier)", "ch": "CHAPTER 2", "badge": "", "bl": ["Dunk will call when he has a lead on some painkillers for Jason."], "steps": null, "tip": "If the call won't come, sleep or run a side job — missions can stall until you do something else.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m36", "t": "Daily Driver", "ch": "CHAPTER 2", "badge": "", "bl": ["Moses wants an '82 Canis Crawler taken back from some clients who didn't pay."], "steps": null, "tip": "The Crawler is an off-roader — take the back way, the road route is watched.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m37", "t": "Behind on Payments", "ch": "CHAPTER 2", "badge": "", "bl": ["Linda is holding the necklace as collateral until the $900 owed for the motel room is paid."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m38", "t": "Slam Dunk", "ch": "CHAPTER 2", "badge": "", "bl": ["Go to Dunk's trailer and find out how he plans to get stronger painkillers for Jason."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m39", "t": "Breakfast Run", "ch": "CHAPTER 2", "badge": "", "bl": ["Head back to the motel to check how Jason's doing."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m40", "t": "Coffee Break", "ch": "CHAPTER 2", "badge": "", "bl": ["After their string of stick-ups, Jason and Lucia sit down over coffee to plan their next move."], "steps": null, "tip": "From this mission on you can switch between Jason and Lucia by holding right on the D-pad. Partner orders too.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m41", "t": "Prepare for Vice City", "ch": "CHAPTER 2", "badge": "", "bl": ["Make at least $15,000 while Dre'Quan sorts out a place to stay in Vice City."], "steps": null, "tip": "The story's first hard money gate — $15,000. Bank it in Family Savings so you can't spend it by accident. Avery Pawn and Kingpin Bowling are right here if you're short.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "othrillbillies", "t": "Thrillbillies", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["There's prize money to be won at the Thrillbilly Mud Club for anyone willing to get dirty."], "steps": null, "tip": "Pays well AND it's the door to Billy's whole questline.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "otwist wrist, smash, ", "t": "Twist Wrist, Smash, Grab", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["Billy is planning a job and needs one more rider to join his crew."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "ohit avery pawn", "t": "Hit Avery Pawn", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["Lucia suggests hitting Avery Pawn in Port Gellhorn together, a shop full of valuables."], "steps": null, "tip": "Fast money for the $15k gate.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "ohit kingpin bowling", "t": "Hit Kingpin Bowling", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["The bowling alley has been taken over by Kolt & Associates and looks like a good next target."], "steps": null, "tip": "Same — good money, low heat if you're clean about it.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "oimpounded vehicle", "t": "Impounded Vehicle", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["Lucia's car has been impounded and she needs to get it back."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m42", "t": "Afternoon Delight", "ch": "CHAPTER 2", "badge": "OPT", "bl": ["Vicki wants to rob her boss at Delights and split the cash."], "steps": null, "tip": "Take the $20k, skip the car he offers — the car's worth almost nothing and the cash has no violent profile attached.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m43", "t": "Checking Out", "ch": "CHAPTER 2", "badge": "PONR", "bl": ["When they're ready, Jason and Lucia pack up and leave the motel to meet Dre'Quan in Vice City."], "steps": null, "tip": "Chapter 2 point of no return. Manual save here: it's the last stop before Vice City.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m44", "t": "Welcome to Vice City", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia arrive in Vice City and look up Jason's old friend Dre'Quan."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m45", "t": "Dealer's Choice", "ch": "CHAPTER 3", "badge": "", "bl": ["Boobie says Jason owes him a favor for the apartment and sends him on a drug deal with Dre'Quan."], "steps": null, "tip": "Jason-only. If you're on Lucia, switch first.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m46", "t": "Meet the Heders", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia go on a double date with Brian and Lori Heder."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m47", "t": "Dubious Provenance", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia take the statue to an antique store in Capri to find out what it really is."], "steps": null, "tip": "After this one Yasmani hands you the snap gun — silent lockpicking for the rest of the game. Story-locked, can't get it earlier.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m48", "t": "Mami Knows Best", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia catches up with her mom, Mia, who has just opened her own real estate business."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "oget your wheels", "t": "Get Your Wheels", "ch": "CHAPTER 3", "badge": "OPT", "bl": ["Get yourself a set of wheels in Vice City."], "steps": null, "tip": "Mod shop it. You'll be driving this thing all chapter.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m49", "t": "Tyrone", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason goes to see Tyrone about some work."], "steps": null, "tip": "Jason-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m50", "t": "Here, Kitty Kitty", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason tracks down a man named Charles to find out where Kitty Litter comes from."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m51", "t": "Send Money to Lorena", "ch": "CHAPTER 3", "badge": "", "bl": ["Send some money to Lorena."], "steps": null, "tip": "Do the money drop the moment it's marked — these stack with Send More Money and stall the chapter if you sit on them.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m52", "t": "Car Service", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia steals a car for Raul."], "steps": null, "tip": "Lucia-only. Insurance bumpers off the car first if it's damaged, Raul checks.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m53", "t": "Send More Money to Lorena", "ch": "CHAPTER 3", "badge": "", "bl": ["Send another payment to Lorena."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m54", "t": "Top Billing", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason, Lucia and Dre'Quan go to see the Real Dimez in concert."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m55", "t": "Boobie Time", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason spends some time driving Boobie around Vice City."], "steps": null, "tip": "Chauffeur chapter. Enjoy it, it's the calm before the heist prep.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m56", "t": "Yasmani's Jewelry Jobs", "ch": "CHAPTER 3", "badge": "", "bl": ["Hit a series of jewelry stores around Vice City and sell the loot to Yasmani."], "steps": null, "tip": "Stealth-clear each store: snap gun the doors quietly, no alarms, higher payout and way less heat. Sell everything to Yasmani before starting the next one.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m57", "t": "First Impressions", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia meet Raul for the first time."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m58", "t": "Caught Slipping", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia have to stop a burglary."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m59", "t": "Crosstown Traffic", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia tails a gang member for Raul, while Jason goes to meet Karim."], "steps": null, "tip": "Keep 2-3 car lengths on the tail. If he turns, cross over and parallel his street.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m60", "t": "Credit Check", "ch": "CHAPTER 3", "badge": "", "bl": ["Raul invites Jason and Lucia to his base to meet his crew."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m61", "t": "Clonin' Keys, Makin' Gs", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia steal a high-end Zorrusso for Randy."], "steps": null, "tip": "The Zorrusso is loud in a bad way — take it out of the garage at low speed, no burnouts.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "orace against yago", "t": "Race Against Yago", "ch": "CHAPTER 3", "badge": "OPT MISS", "bl": ["Take on Yago in a race."], "steps": null, "tip": "Time-sensitive and gone forever if you skip it. It shows up right around here.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m62", "t": "Sinfrontera National Bank", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia scope out a bank as preparations for a big heist begin."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m63", "t": "Security Expert", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia meet a security expert who could help with the heist."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m64", "t": "Heist Planning", "ch": "CHAPTER 3", "badge": "", "bl": ["Raul is assembling a crew to rob the Sinfrontera National Bank, and there's plenty of prep work to do first."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m65", "t": "Ride or Die", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason helps out Dre'Quan."], "steps": null, "tip": "Jason-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m66", "t": "Company Property", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia meet Brian and help with a weapons shipment."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m67", "t": "The Missing Link", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia meets Andrea, and the trail leads her to a cockfight."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m68", "t": "Safe Word", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia steals a practice safe and learns a new skill."], "steps": null, "tip": "The drilling minigame: listen for the change in tone, don't watch the dial. It's the same skill the real heist uses.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m69", "t": "Cooties", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia helps shoot a music video."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m70", "t": "South Leonida Real Estate", "ch": "CHAPTER 3", "badge": "", "bl": ["Lucia meets up with Mia again and has another run-in with the M7 gang."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "opick up shayna", "t": "Pick Up Shayna", "ch": "CHAPTER 3", "badge": "OPT MISS", "bl": ["Someone needs Lucia to pick them up."], "steps": null, "tip": "Lucia-only and time-sensitive. Do it the hour it appears.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m71", "t": "Hidden Charges", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia get the explosives ready for the heist."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m72", "t": "Bricked Up", "ch": "CHAPTER 3", "badge": "", "bl": ["Jason and Lucia do some work for Boobie."], "steps": null, "tip": "Secret worth keeping: Raymond's golden Draco can be yours during this mission if you take the hidden step to keep it. Also try grabbing it before the cops phase — it's a whole loadout for Chapter 4.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m73", "t": "The Cartel Heist", "ch": "CHAPTER 3", "badge": "", "bl": ["The plan is set and it is time to hit the bank."], "steps": null, "tip": "The mid-game setpiece. Manual save before you start. Inside, keep the crew moving — the vault timer is generous but the alarm response isn't. Shoot legs, not heads: wounded guards don't spike your rep.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m74", "t": "Ocean Beach", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia set up shop in Ocean Beach."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m75", "t": "Another Life", "ch": "CHAPTER 4", "badge": "", "bl": ["Lucia thinks back on her past."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "opool day", "t": "Pool Day", "ch": "CHAPTER 4", "badge": "OPT MISS", "bl": ["Time for a day at the pool."], "steps": null, "tip": "Easy relationship points, gone once the chapter moves.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "oattend eddie acosta'", "t": "Attend Eddie Acosta's Party", "ch": "CHAPTER 4", "badge": "OPT MISS", "bl": ["Eddie Acosta is throwing a party, and you're invited."], "steps": null, "tip": "One-shot invite. It also unlocks Eddie's whole questline.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m76", "t": "Company Cars", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia pick up some new wheels."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m77", "t": "Lawyer Up", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia meet a lawyer, Abe Gonzalez."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m78", "t": "Party Hard", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia work personal security for a celebrity."], "steps": null, "tip": "Bouncer rules: get between the problem and the client, don't chase.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m79", "t": "Heavy Lifting", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia have a delivery to make."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "oit's a date!", "t": "It's a Date!", "ch": "CHAPTER 4", "badge": "OPT", "bl": ["Time for a date night."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m80", "t": "Photo/Shoot", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason, Lucia and Dre'Quan shoot a promo."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "obad driver!", "t": "Bad Driver!", "ch": "CHAPTER 4", "badge": "OPT", "bl": ["Track down Felipe."], "steps": null, "tip": "Felipe's location moves — check the closest garage icon, not the pin's first spot.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "odre'quan's gift", "t": "Dre'Quan's Gift", "ch": "CHAPTER 4", "badge": "OPT", "bl": ["An optional gift waiting for you."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m81", "t": "Making Gainz", "ch": "CHAPTER 4", "badge": "", "bl": ["Raul has a plan, and Lucia hits the gym to get to know someone new."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m82", "t": "Blood Sweat and Gear", "ch": "CHAPTER 4", "badge": "", "bl": ["Lucia trains on the Trauma Floor for the first time, under the eyes of Kordell's crew."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m83", "t": "Too Much Baggage", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason scopes out the airport and does some baggage handling."], "steps": null, "tip": "Jason-only. The hidden package is behind the toilet in the staff area — that's not a joke, that's where it is.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m84", "t": "Watch It", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Dre'Quan meet a club owner."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m85", "t": "Cash Injections", "ch": "CHAPTER 4", "badge": "", "bl": ["Lucia hangs out with Nate and helps out an associate."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m86", "t": "Amateur Hour", "ch": "CHAPTER 4", "badge": "", "bl": ["Lucia helps Cisco confront a director."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m87", "t": "Dirty Work", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia deal with Raina and make some new inroads."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m88", "t": "Adventures in Babysitting", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason works nightclub security for Andrés."], "steps": null, "tip": "Jason-only. Longest stealth/security mission of the chapter — clear route in your head before the guests arrive.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "othis is a free call ", "t": "This is a Free Call From… (Pick up Shayna)", "ch": "CHAPTER 4", "badge": "OPT MISS", "bl": ["Shayna needs a ride."], "steps": null, "tip": "Lucia-only, time-sensitive — the call expires. (Listed at the end of Chapter 3 above too; whichever fires first.)", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m89", "t": "Fresh Evidence", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Dre'Quan go after some blackmail material."], "steps": null, "tip": "The golden KZ-59 is behind the secret door in the mansion — get past the tiger first, then don't leave without the rifle.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m90", "t": "Power Play", "ch": "CHAPTER 4", "badge": "", "bl": ["Help out Kordell's crew and gather some intel."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m91", "t": "Child's Play", "ch": "CHAPTER 4", "badge": "", "bl": ["Something comes up involving Rafa, and Jason and Lucia step in to help out an acquaintance."], "steps": null, "tip": "Scout with the binoculars before you move — the rescue route is cleaner than it looks from ground level.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m92", "t": "Headliners", "ch": "CHAPTER 4", "badge": "", "bl": ["The Dimez perform at VYB, and Jason and Lucia help with the launch party."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m93", "t": "Close Surveillance", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason uses a spy drone to keep an eye on some bodybuilders."], "steps": null, "tip": "Drone altitude is your friend: high enough to see, low enough to read faces when the game asks you to ID someone.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m94", "t": "Delivery Method", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason goes undercover to help Andrea."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m95", "t": "Team Building", "ch": "CHAPTER 4", "badge": "", "bl": ["Lucia meets Kordell and has to prove herself."], "steps": null, "tip": "Lucia-only.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m96", "t": "Fully Catered", "ch": "CHAPTER 4", "badge": "", "bl": ["Jason and Lucia steal a catering truck."], "steps": null, "tip": "The truck is slow. Plan the exit before you start it — one loop around the block costs you the calm getaway.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m97", "t": "VCIA Takedown", "ch": "CHAPTER 4", "badge": "", "bl": ["The airport heist is a go."], "steps": null, "tip": "The Chapter 4 setpiece. Manual save first. The runway escape is about speed, not combat — don't stop to fight the last wave.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m98", "t": "Tie Up Loose Ends", "ch": "CHAPTER 4", "badge": "", "bl": ["After the heist, Jason and Lucia wait to hear from Raul about the hard drive."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "othat's where the mon", "t": "That's Where the Money Is…", "ch": "CHAPTER 4", "badge": "OPT", "bl": ["Yasmani has a tip about a security van that could lead you straight to a bank vault."], "steps": null, "tip": "The cafe job: wait at Cafe Orquidea through the meet, then all eight vaults open — up to $205K in one vault. It's the single biggest legal-ish payday in the game.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m99", "t": "Sunset", "ch": "CHAPTER 4", "badge": "PONR", "bl": ["Jason and Lucia go looking for answers."], "steps": null, "tip": "Chapter 4 point of no return. Save here too.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m100", "t": "Starting From Zero", "ch": "CHAPTER 4", "badge": "", "bl": ["The final mission of Chapter 4."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m101", "t": "Bird in the Hand", "ch": "CHAPTER 5", "badge": "", "bl": ["Jason and Lucia boost a new ride."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m102", "t": "Taking Liberties", "ch": "CHAPTER 5", "badge": "", "bl": ["A new plan comes together."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m103", "t": "Doggie Bag", "ch": "CHAPTER 5", "badge": "", "bl": ["Meet Vinny and go hunting for some contraband."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m104", "t": "VC Baby", "ch": "CHAPTER 5", "badge": "", "bl": ["Mattia gets in touch and asks for help."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m105", "t": "Operation Savage Glory", "ch": "CHAPTER 5", "badge": "", "bl": ["A valuable shipment needs to be recovered."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m106", "t": "Honest Abe", "ch": "CHAPTER 5", "badge": "", "bl": ["Time to negotiate a deal with Abe."], "steps": null, "tip": "Hold your ground in the negotiation — the better the deal you land here, the more the finale pays for it.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m107", "t": "Unfinished Business", "ch": "CHAPTER 5", "badge": "PONR", "bl": ["The hard drive deal is almost done: tie up loose ends or move ahead with Abe's offer."], "steps": null, "tip": "Point of no return. MAKE A MANUAL SAVE before this — the 8 endings are decided by your choices from here on, and two saves let you see more than one.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "opay abe's fee", "t": "Pay Abe's Fee", "ch": "CHAPTER 5", "badge": "OPT", "bl": ["Settle what you owe Abe before the finale."], "steps": null, "tip": "", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m108", "t": "Protective Custody", "ch": "CHAPTER 5", "badge": "", "bl": ["The couple work together."], "steps": null, "tip": "First of the two ending-deciding missions. Your choice here sets which branch you're on.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}, {"id": "m109", "t": "The End of the Road", "ch": "CHAPTER 5", "badge": "", "bl": ["The final mission of the GTA 6 story."], "steps": null, "tip": "The last choice of the game. Endings depend on this, Protective Custody, your relationship meter, Family Savings and your criminal profile — the best ending (Two Years Later) wants a strong relationship, real savings and a clean-ish profile. After the credits the game rewinds to just before the finale, so you can replay for the others.", "vid": null, "walk": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"}];
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var end = parseInt(el.getAttribute('data-count'),10);
+    if(reduce || isNaN(end) || end === 0){ el.textContent = end; return; }
+    var t0=null, dur=800;
+    function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/dur,1); el.textContent=Math.round(end*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  });
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+  setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});},1600);
+  if(!reduce && window.matchMedia && window.matchMedia('(hover: hover)').matches){
+    document.querySelectorAll('.chip').forEach(function(el){
+      el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect();var x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;el.style.transform='translate('+(x*6).toFixed(1)+'px,'+(y*6).toFixed(1)+'px)';});
+      el.addEventListener('mouseleave',function(){el.style.transform='';});
+    });
+  }
+  // search
+  var q=document.getElementById('q'), go=document.getElementById('go'), nr=document.getElementById('nr');
+  var all=[].slice.call(document.querySelectorAll('.m')), chaps=[].slice.call(document.querySelectorAll('#home .chap'));
+  function run(){
+    var s=q.value.trim().toLowerCase();
+    if(!s){ all.forEach(function(d){d.style.display='';}); chaps.forEach(function(c){c.style.display='';}); nr.style.display='none'; return; }
+    var hits=0;
+    all.forEach(function(d){ var t=d.textContent.toLowerCase(); var hit=t.indexOf(s)>-1; d.style.display=hit?'':'none'; if(hit){d.open=true;hits++;} });
+    chaps.forEach(function(c){ var any=c.querySelector('.m:not([style*="none"])'); c.style.display=any?'':'none'; });
+    nr.style.display=hits?'none':'block';
+  }
+  go.addEventListener('click',run);
+  q.addEventListener('input',function(){ if(q.value.trim().length>2) run(); });
+  q.addEventListener('keydown',function(e){ if(e.key==='Enter') run(); });
+
+  // mission pages (hash-routed, video embedded big)
+  var pg=document.getElementById('pg'), pgv=document.getElementById('pgv'),
+      pgt=document.getElementById('pgt'), pgch=document.getElementById('pgch'),
+      pgb=document.getElementById('pgbody'), pgtip=document.getElementById('pgtip'),
+      pgl=document.getElementById('pglbl'), pglk=document.getElementById('pglinks');
+  var PL1="https://www.youtube.com/playlist?list=PLCoSUefLJQE4", PL2="https://www.youtube.com/playlist?list=PLPb0S9KmRWMY";
+  function embed(m){
+    if(m.vid){ return '<iframe src="https://www.youtube-nocookie.com/embed/'+m.vid+'" title="video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>'; }
+    return '<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLCoSUefLJQE4" title="video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+  }
+  function route(){
+    var h=location.hash||'';
+    var m=null;
+    if(h.indexOf('#pg-')===0){ var id=h.slice(4);
+      for(var i=0;i<MD.length;i++){ if(MD[i].id===id){ m=MD[i]; break; } } }
+    if(!m){ pg.classList.remove('on'); pgv.innerHTML=''; return; }
+    pg.classList.add('on'); pg.scrollTop=0;
+    pgch.textContent=m.ch; pgt.textContent=m.t;
+    pgv.innerHTML=embed(m);
+    var body='';
+    if(m.steps && m.steps.length){
+      pgl.textContent='FULL WALKTHROUGH';
+      body='<ol class="steps">';
+      m.steps.forEach(function(s){ body+='<li><b>'+s[0]+'.</b> '+s[1]+'</li>'; });
+      body+='</ol>';
+    } else {
+      pgl.textContent='INSTRUCTIONS';
+      body='<ul class="instr">'; m.bl.forEach(function(b){ body+='<li>'+b+'</li>'; }); body+='</ul>';
+    }
+    pgb.innerHTML=body;
+    if(m.tip){ pgtip.style.display='block'; pgtip.innerHTML='<span class="ttag">PRO TIP</span> '+m.tip; } else { pgtip.style.display='none'; }
+    var lk='<a class="vlink" href="'+PL1+'">&#9654; mission-by-mission playlist</a>'
+          +'<a class="vlink dim" href="'+PL2+'">&#9654; full playlist</a>';
+    if(m.vid){ lk='<a class="vlink" href="https://www.youtube.com/watch?v='+m.vid+'">&#9654; open this video on YouTube</a>'+lk; }
+    lk+='<a class="vlink dim" href="'+m.walk+'">written walkthrough &#8599;</a>';
+    pglk.innerHTML=lk;
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+</body>
+</html>
