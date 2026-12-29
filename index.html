@@ -100,10 +100,13 @@ h2.ch.ch6{color:#b48aff;border-bottom-color:rgba(180,138,255,.5)}
 .vfall{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:var(--mut);font-size:12px;text-decoration:none}
 .vfall b{color:var(--pink);font-size:14px}
 .pg .lbl{margin-top:18px}
-.pg .steps{margin:0 0 0 18px;font-size:14px}
-.pg .steps li{margin-bottom:9px}
-.pg .steps b{color:var(--pink)}
-.pg .instr{font-size:14px}
+.pg .steps{list-style:none;margin:0;padding:0;counter-reset:st}
+.pg .steps li{counter-increment:st;position:relative;margin:0 0 10px;padding:10px 12px 10px 46px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;line-height:1.55}
+.pg .steps li:before{content:counter(st);position:absolute;left:10px;top:11px;width:24px;height:24px;border-radius:8px;background:linear-gradient(135deg,#ff3d7f,#ff2d78);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 0 8px rgba(255,61,127,.45)}
+.pg .steps b{display:block;color:var(--pink);margin:0 0 3px;letter-spacing:.2px}
+.pg .instr{list-style:none;margin:0;padding:0;font-size:14px}
+.pg .instr li{position:relative;margin:0 0 9px;padding-left:19px;line-height:1.55}
+.pg .instr li:before{content:"";position:absolute;left:2px;top:7px;width:7px;height:7px;background:var(--teal);box-shadow:0 0 6px rgba(45,212,191,.6);transform:rotate(45deg)}
 .pg .tip{margin-top:14px}
 .pg .vrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .vlink{background:rgba(255,61,127,.13);color:#ff92bb;text-decoration:none;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:20px}
@@ -1057,7 +1060,7 @@ var MD = [{"id": "m1", "t": "Prologue", "ch": "PROLOGUE", "badge": "", "bl": ["L
     if(m.steps && m.steps.length){
       pgl.textContent='FULL WALKTHROUGH';
       body='<ol class="steps">';
-      m.steps.forEach(function(s){ body+='<li><b>'+s[0]+'.</b> '+s[1]+'</li>'; });
+      m.steps.forEach(function(s){ body+='<li><b>'+s[0]+'</b>'+s[1]+'</li>'; });
       body+='</ol>';
     } else {
       pgl.textContent='INSTRUCTIONS';
